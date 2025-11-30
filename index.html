@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Unbundl - Landing</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="favicon.ico">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#">Unbundl</a>
+      <nav class="nav" id="nav">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#features" class="nav-link">Features</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#testimonials" class="nav-link">Testimonials</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+      <button id="menuToggle" class="menu-toggle" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-left">
+          <p class="eyebrow">Product • Landing</p>
+          <h1 class="hero-title">Build faster with Unbundl components</h1>
+          <p class="hero-sub">Pixel-perfect landing page templates based on Figma designs. Responsive and accessible by default.</p>
+          <div class="hero-ctas">
+            <a class="btn primary" href="#features">Get started</a>
+            <a class="btn outline" href="#about">How it works</a>
+          </div>
+          <ul class="trust-list">
+            <li>Used by teams worldwide</li>
+            <li>No frameworks required</li>
+          </ul>
+        </div>
+        <div class="hero-right">
+          <img src="images/hero.png" alt="Hero illustration" class="hero-illustration">
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section features">
+      <div class="container">
+        <h2 class="section-title">Features</h2>
+        <p class="section-sub">Carefully designed pieces you can reuse to speed up your build.</p>
+        <div class="features-grid">
+          <article class="feature">
+            <img src="images/feature-1.png" alt="Responsive layout" class="feature-asset">
+            <h3>Responsive layout</h3>
+            <p>Layouts adapt across devices using CSS Grid and Flexbox.</p>
+          </article>
+          <article class="feature">
+            <img src="images/feature-2.png" alt="Semantic markup" class="feature-asset">
+            <h3>Semantic markup</h3>
+            <p>Accessible structure for assistive tech and SEO.</p>
+          </article>
+          <article class="feature">
+            <img src="images/feature-3.png" alt="Vanilla JS" class="feature-asset">
+            <h3>Vanilla JS</h3>
+            <p>Small, framework-free scripts for interaction.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section about">
+      <div class="container about-grid">
+        <div class="about-media">
+          <img src="images/about.png" alt="About illustration">
+        </div>
+        <div class="about-content">
+          <h2 class="section-title">How it works</h2>
+          <p class="section-sub">Duplicate the Figma file, export assets, drop them into the project and tweak the CSS tokens.</p>
+          <ol class="how-list">
+            <li><strong>Inspect</strong> the Figma tokens for fonts and colors.</li>
+            <li><strong>Export</strong> images as PNG or SVG @2x.</li>
+            <li><strong>Replace</strong> placeholders in the images/ folder and adjust CSS vars.</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section id="testimonials" class="section testimonials">
+      <div class="container">
+        <h2 class="section-title">Testimonials</h2>
+        <p class="section-sub">What people using the templates say</p>
+        <div class="testimonials-wrap" id="testimonialsWrap">
+          <div class="testimonial-card active">
+            <p class="quote">"Saved us weeks of work — simple to adapt and deploy."</p>
+            <div class="testimonial-meta">
+              <img src="images/testimonial-avatar.png" alt="Alex Morgan" class="avatar">
+              <div class="meta-text">
+                <span class="name">Alex Morgan</span>
+                <span class="role">Product Lead</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <p class="quote">"Perfect for building quick marketing pages without frameworks."</p>
+            <div class="testimonial-meta">
+              <img src="images/testimonial-avatar.png" alt="Sam Lee" class="avatar">
+              <div class="meta-text">
+                <span class="name">Sam Lee</span>
+                <span class="role">Frontend Dev</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-controls">
+          <button id="prevTest" class="t-btn" aria-label="Previous">‹</button>
+          <button id="nextTest" class="t-btn" aria-label="Next">›</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-left">
+        <a class="brand" href="#">Unbundl</a>
+        <p class="copyright">© <span id="copyYear"></span> Unbundl. All rights reserved.</p>
+      </div>
+      <div class="footer-right">
+        <nav class="footer-nav">
+          <a href="#features">Features</a>
+          <a href="#about">About</a>
+          <a href="#testimonials">Testimonials</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
